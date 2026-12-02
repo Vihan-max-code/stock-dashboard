@@ -1,105 +1,105 @@
 {
-  "generatedAt": "2026-12-01T10:15:13.156Z",
+  "generatedAt": "2026-12-02T17:06:00.148Z",
   "quotes": {
     "AAPL": {
-      "price": 354,
-      "changePercent": -1.2662
+      "price": 351.19,
+      "changePercent": -0.7938
     },
     "MSFT": {
-      "price": 487.2,
-      "changePercent": -1.1464
+      "price": 475.46,
+      "changePercent": -2.4097
     },
     "NVDA": {
-      "price": 152.55,
-      "changePercent": 1.3689
+      "price": 156.67,
+      "changePercent": 2.7008
     },
     "GOOGL": {
-      "price": 295.16,
-      "changePercent": 7.3465
+      "price": 299.975,
+      "changePercent": 1.6313
     },
     "AMZN": {
-      "price": 258.74,
-      "changePercent": 1.818
+      "price": 262.48,
+      "changePercent": 1.4455
     },
     "META": {
-      "price": 633.47,
-      "changePercent": 0.7171
+      "price": 647.97,
+      "changePercent": 2.289
     },
     "JPM": {
-      "price": 322.31,
-      "changePercent": -0.2013
+      "price": 324.11,
+      "changePercent": 0.5585
     },
     "UNH": {
-      "price": 355.13,
-      "changePercent": 1.0586
+      "price": 350.6,
+      "changePercent": -1.2756
     },
     "XOM": {
-      "price": 161.5,
-      "changePercent": 0.8241
+      "price": 162.11,
+      "changePercent": 0.3777
     },
     "TSLA": {
-      "price": 413.73,
-      "changePercent": 3.4325
+      "price": 424.46,
+      "changePercent": 2.5935
     },
     "KO": {
-      "price": 95.94,
-      "changePercent": -1.499
+      "price": 93.98,
+      "changePercent": -1.4905
     },
     "WMT": {
-      "price": 130.03,
-      "changePercent": -2.3286
+      "price": 127.35,
+      "changePercent": -2.0611
     },
     "V": {
-      "price": 428.75,
-      "changePercent": -0.1886
+      "price": 424.97,
+      "changePercent": -0.8816
     },
     "BAC": {
-      "price": 48.64,
-      "changePercent": -0.8763
+      "price": 48.7,
+      "changePercent": 0.1234
     },
     "LLY": {
-      "price": 1394.32,
-      "changePercent": 0.1393
+      "price": 1376.94,
+      "changePercent": -1.2465
     },
     "PFE": {
-      "price": 28.59,
-      "changePercent": 0.2454
+      "price": 28.27,
+      "changePercent": -1.1193
     },
     "PG": {
-      "price": 172.96,
-      "changePercent": 0.0579
+      "price": 172.02,
+      "changePercent": -0.5435
     },
     "HD": {
-      "price": 355.29,
-      "changePercent": -1.8942
+      "price": 355.28,
+      "changePercent": -0.0028
     },
     "MCD": {
-      "price": 278.42,
-      "changePercent": -1.4861
+      "price": 271.82,
+      "changePercent": -1.6773
     },
     "DIS": {
-      "price": 128.59,
-      "changePercent": 1.061
+      "price": 130.98,
+      "changePercent": 1.8586
     },
     "CAT": {
-      "price": 572.28,
-      "changePercent": 1.8763
+      "price": 590.01,
+      "changePercent": 3.0981
     },
     "NEE": {
-      "price": 85,
-      "changePercent": 0.0589
+      "price": 85.73,
+      "changePercent": 0.8588
     },
     "LIN": {
-      "price": 530.34,
-      "changePercent": -0.4262
+      "price": 523.75,
+      "changePercent": -1.2426
     },
     "AMT": {
-      "price": 184.57,
-      "changePercent": -0.1947
+      "price": 182.17,
+      "changePercent": -1.3003
     },
     "AVGO": {
-      "price": 324.3,
-      "changePercent": 3.8292
+      "price": 341.86,
+      "changePercent": 5.4147
     }
   },
   "errors": {
