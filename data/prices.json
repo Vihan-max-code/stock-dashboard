@@ -1,105 +1,108 @@
 {
-  "generatedAt": "2026-12-12T11:34:05.697Z",
+  "generatedAt": "2026-12-15T15:45:44.742Z",
   "quotes": {
     "AAPL": {
-      "price": 338.65,
-      "changePercent": -0.8142
+      "price": 332.67,
+      "changePercent": -1.7658
     },
     "MSFT": {
-      "price": 439.91,
-      "changePercent": -0.3827
+      "price": 428.19,
+      "changePercent": -2.6642
     },
     "NVDA": {
-      "price": 127.53,
-      "changePercent": 1.5609
+      "price": 123.62,
+      "changePercent": -3.0659
     },
     "GOOGL": {
-      "price": 268.85,
-      "changePercent": -1.1508
+      "price": 266.59,
+      "changePercent": -0.8406
     },
     "AMZN": {
-      "price": 252.39,
-      "changePercent": 1.0004
+      "price": 253.28,
+      "changePercent": 0.3526
     },
     "META": {
-      "price": 687.34,
-      "changePercent": 5.8521
+      "price": 659.14,
+      "changePercent": -4.0264
     },
     "JPM": {
-      "price": 302.9,
-      "changePercent": -0.0924
+      "price": 294.09,
+      "changePercent": -2.9086
     },
     "UNH": {
-      "price": 341.69,
-      "changePercent": -1.2514
+      "price": 339.82,
+      "changePercent": -0.5473
     },
     "XOM": {
-      "price": 152.54,
-      "changePercent": -5.2605
+      "price": 151.23,
+      "changePercent": -0.8588
     },
     "TSLA": {
-      "price": 349.17,
-      "changePercent": 0.3737
+      "price": 362.57,
+      "changePercent": 3.8377
     },
     "KO": {
-      "price": 94.18,
-      "changePercent": -1.0506
+      "price": 93.43,
+      "changePercent": -0.7963
     },
     "WMT": {
-      "price": 124.17,
-      "changePercent": -0.1625
+      "price": 122.6,
+      "changePercent": -1.2644
     },
     "V": {
-      "price": 429.4,
-      "changePercent": -0.2578
+      "price": 428.69,
+      "changePercent": -0.1653
     },
     "BAC": {
-      "price": 45.33,
-      "changePercent": 0.0221
+      "price": 44.26,
+      "changePercent": -2.3605
     },
     "LLY": {
-      "price": 1374.86,
-      "changePercent": 0.3562
+      "price": 1363.35,
+      "changePercent": -0.8372
     },
     "PFE": {
-      "price": 27.82,
-      "changePercent": -0.82
+      "price": 27.96,
+      "changePercent": 0.5032
     },
     "PG": {
-      "price": 173.06,
-      "changePercent": -0.3857
+      "price": 172.72,
+      "changePercent": -0.1965
     },
     "HD": {
-      "price": 346.02,
-      "changePercent": 0.2521
+      "price": 339.63,
+      "changePercent": -1.8467
     },
     "MCD": {
-      "price": 283.78,
-      "changePercent": 0.1624
+      "price": 287.52,
+      "changePercent": 1.3179
     },
     "DIS": {
-      "price": 131.7,
-      "changePercent": -0.5362
+      "price": 132.21,
+      "changePercent": 0.3872
     },
     "CAT": {
-      "price": 530,
-      "changePercent": -0.0377
+      "price": 532.2,
+      "changePercent": 0.4151
     },
     "NEE": {
-      "price": 80.04,
-      "changePercent": -2.8994
+      "price": 80.28,
+      "changePercent": 0.2999
     },
     "LIN": {
-      "price": 504.56,
-      "changePercent": -0.6733
+      "price": 500.69,
+      "changePercent": -0.767
     },
     "AMT": {
-      "price": 189.2,
-      "changePercent": 0.6276
+      "price": 189.51,
+      "changePercent": 0.1638
+    },
+    "AVGO": {
+      "price": 348.12,
+      "changePercent": -0.764
     }
   },
   "errors": {
-    "AVGO": "API message: We have detected your API key as ZDJJRBP3U89X9DCD and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.",
     "NFLX": "API message: We have detected your API key as ZDJJRBP3U89X9DCD and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.",
     "AMD": "API message: We have detected your API key as ZDJJRBP3U89X9DCD and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.",
     "COST": "API message: We have detected your API key as ZDJJRBP3U89X9DCD and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.",
