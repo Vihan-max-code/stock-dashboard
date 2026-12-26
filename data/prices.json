@@ -1,105 +1,105 @@
 {
-  "generatedAt": "2026-12-25T01:49:51.784Z",
+  "generatedAt": "2026-12-26T01:47:48.688Z",
   "quotes": {
     "AAPL": {
       "price": 345.67,
-      "changePercent": 0.9462
+      "changePercent": 0
     },
     "MSFT": {
       "price": 466.63,
-      "changePercent": 1.395
+      "changePercent": 0
     },
     "NVDA": {
       "price": 141.83,
-      "changePercent": 0.7244
+      "changePercent": 0
     },
     "GOOGL": {
       "price": 292.91,
-      "changePercent": 1.2059
+      "changePercent": 0
     },
     "AMZN": {
       "price": 274.21,
-      "changePercent": 0.355
+      "changePercent": 0
     },
     "META": {
       "price": 736.89,
-      "changePercent": 0.9134
+      "changePercent": 0
     },
     "JPM": {
       "price": 311.5,
-      "changePercent": 0.8123
+      "changePercent": 0
     },
     "UNH": {
       "price": 350.35,
-      "changePercent": 1.1666
+      "changePercent": 0
     },
     "XOM": {
       "price": 160.16,
-      "changePercent": 0.6157
+      "changePercent": 0
     },
     "TSLA": {
       "price": 393.52,
-      "changePercent": -0.1269
+      "changePercent": 0
     },
     "KO": {
       "price": 94.07,
-      "changePercent": 0.5129
+      "changePercent": 0
     },
     "WMT": {
       "price": 124.71,
-      "changePercent": 1.1026
+      "changePercent": 0
     },
     "V": {
       "price": 447.41,
-      "changePercent": 1.5088
+      "changePercent": 0
     },
     "BAC": {
       "price": 47.45,
-      "changePercent": 1.1943
+      "changePercent": 0
     },
     "LLY": {
       "price": 1349.81,
-      "changePercent": 1.5483
+      "changePercent": 0
     },
     "PFE": {
       "price": 26.71,
-      "changePercent": 0.983
+      "changePercent": 0
     },
     "PG": {
       "price": 176.49,
-      "changePercent": 0.7766
+      "changePercent": 0
     },
     "HD": {
       "price": 332.4,
-      "changePercent": 0.2987
+      "changePercent": 0
     },
     "MCD": {
       "price": 287.03,
-      "changePercent": 0.7689
+      "changePercent": 0
     },
     "DIS": {
       "price": 136.27,
-      "changePercent": 0.9856
+      "changePercent": 0
     },
     "CAT": {
       "price": 588.78,
-      "changePercent": 0.4059
+      "changePercent": 0
     },
     "NEE": {
       "price": 83.95,
-      "changePercent": 0.5028
+      "changePercent": 0
     },
     "LIN": {
       "price": 508.25,
-      "changePercent": 0.7034
+      "changePercent": 0
     },
     "AMT": {
       "price": 204.29,
-      "changePercent": 1.5459
+      "changePercent": 0
     },
     "AVGO": {
       "price": 398.38,
-      "changePercent": -0.3178
+      "changePercent": 0
     }
   },
   "errors": {
